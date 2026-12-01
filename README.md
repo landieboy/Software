@@ -27,7 +27,7 @@
 捐助
 如果您觉得我们的开源软件对你有所帮助，请扫下方二维码打赏我们一杯咖啡。
 
-![输入图片说明](https://foruda.gitee.com/images/1796099066502870925/e40e6415_16349773.png "@喜欢的话请我喝瓶水吧（合图） .png")
+![输入图片说明](https://ys-c.ysepan.com/v0/landieboy/AfO-BePd_QEJC5klofgNp/3LyFCAhDSzI2MTIwMQkxMjI4MzMuNjUN-b8-l/@喜欢的话请我喝瓶水吧（合图） .png ")
 
 
 联系
