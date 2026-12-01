@@ -7,7 +7,7 @@
 他们正在使用
 这些公司或软件正在使用我们分享的开源软件：
 
-① https://github.com/landieboy/Software
+① https://github.com/landieboy/Software](https://gitee.com/qq117776417/blue-butterfly-media-studio
 
 ② https://atomgit.com/qq117776417
 
