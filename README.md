@@ -3,8 +3,9 @@
 
 蓝蝶传媒工作室 正式成立于2010年3月27日， 致力于立足亚洲，辐射全球，为全球各地的用户提供优质的网络服务。
 
+
 他们正在使用
-这些公司或软件正在使用我们的开源软件：
+这些公司或软件正在使用我们分享的开源软件：
 
 ① https://github.com/landieboy/Software
 
@@ -19,15 +20,17 @@
 ⑥ https://www.paypal.com/paypalme/15720500151
 
 
+
 如有需要其他帮助
 请发送申请邮件至 landieboy@126.com
 
 
 
-捐助
-如果您觉得我们的开源软件对你有所帮助，请扫下方二维码打赏我们一杯咖啡。
+### 捐助
+如果您觉得我们分享的开源软件对你有所帮助，请扫下方二维码打赏我们一杯咖啡。
 
-![输入图片说明](https://ys-c.ysepan.com/v0/landieboy/AfO-BePd_QEJC5klofgNp/3LyFCAhDSzI2MTIwMQkxMjI4MzMuNjUN-b8-l/@喜欢的话请我喝瓶水吧（合图） .png ")
+![输入图片说明](https://foruda.gitee.com/images/1796099066502870925/e40e6415_16349773.png "@喜欢的话请我喝瓶水吧（合图） .png")
+
 
 
 联系
