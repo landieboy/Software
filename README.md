@@ -4,8 +4,10 @@
 蓝蝶传媒工作室 正式成立于2010年3月27日， 致力于立足亚洲，辐射全球，为全球各地的用户提供优质的网络服务。
 
 
+
 他们正在使用
 这些公司或软件正在使用我们分享的开源软件：
+
 
 ① https://gitee.com/qq117776417/blue-butterfly-media-studio
 
@@ -18,6 +20,8 @@
 ⑤ https://www.youtube.com/@landieboy
 
 ⑥ https://www.paypal.com/paypalme/15720500151
+
+⑦ https://www.kdocs.cn/l/crIBvXqwky5l
 
 
 
