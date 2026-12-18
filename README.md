@@ -19,7 +19,7 @@
 
 ⑤ https://www.youtube.com/@landieboy
 
-⑥ https://www.paypal.com/paypalme/15720500151
+⑥ https://www.jianguoyun.com/p/DUhJZ6oQlJCUChjgoa8GIAA
 
 ⑦ https://www.kdocs.cn/l/crIBvXqwky5l
 
@@ -42,7 +42,7 @@
 
 网 站：    https://landieboy.icoc.vc
 
-链 接：    https://www.jianguoyun.com/p/DcQKJIIQlJCUChiC1q4GIAA
+链 接：    https://workdrive.zohopublic.com.cn/writer/open/0aken540a783d30244e13881b46a52163c0df
 
 Weibo：    https://weibo.com/u/5268718845
 
